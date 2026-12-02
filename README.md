@@ -9,7 +9,7 @@
 - 📘 원저 저장소 — [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading)
 - 🌐 공식 보조자료 — [ml4trading.io](https://ml4trading.io)
 - 🎓 자매 저장소 (이론 심화) — [ml4t-grad-lectures](https://github.com/keerhee/ml4t-grad-lectures) · 금융공학 대학원 16주
-- 📄 이 저장소 — 슬라이드 17개 · 713쪽 · PDF
+- 📄 이 저장소 — 슬라이드 17개 · 731쪽 · PDF
 
 ---
 
@@ -30,43 +30,43 @@
 
 | | 주제 | 내용 | 원저 | 쪽 |
 |---|---|---|---|---|
-| [W01](slides/W01_process_is_edge.pdf) | 프로세스가 곧 비교우위 | 워크플로 지도 · 탐색-확증 경계 · 레짐 탐지 실습 | 1장 | 21 |
-| [W02](slides/W02_financial_data.pdf) | 금융 데이터 | 데이터 분류 · 시점 정합 · 바 샘플링 · 합성 데이터(VAE·GAN·디퓨전) | 2–5장 | 48 |
-| [W03](slides/W03_research_design.pdf) | 연구 설계와 학습 과제 | 전략 명세 · 워크포워드 검증 · 라벨 설계 · 신호 심사 | 6–7장 | 47 |
-| [W04](slides/W04_features.pdf) | 피처 엔지니어링 | 가격 파생 피처 · 모델 산출 피처 · 텍스트 피처 · 누출 차단 | 8–10장 | 48 |
+| [W01](slides/W01_process_is_edge.pdf) | 프로세스가 곧 비교우위 | 워크플로 지도 · 탐색-확증 경계 · 레짐 탐지 실습 | 1장 | 22 |
+| [W02](slides/W02_financial_data.pdf) | 금융 데이터 | 데이터 분류 · 시점 정합 · 바 샘플링 · 합성 데이터(VAE·GAN·확산 모델) | 2–5장 | 49 |
+| [W03](slides/W03_research_design.pdf) | 연구 설계와 학습 과제 | 전략 명세 · 워크포워드 검증 · 라벨 설계 · 신호 심사 | 6–7장 | 48 |
+| [W04](slides/W04_features.pdf) | 피처 엔지니어링 | 가격 파생 피처 · 모델 산출 피처 · 텍스트 피처 · 누출 차단 | 8–10장 | 49 |
 
 ### Part II · 모델 개발 (W5–W6)
 
 | | 주제 | 내용 | 원저 | 쪽 |
 |---|---|---|---|---|
-| [W05](slides/W05_models_1.pdf) | 모델 개발 I | 정규화 선형 베이스라인 · GBM · 튜닝·해석·불확실성 | 11–12장 | 62 |
-| [W06](slides/W06_models_2.pdf) | 모델 개발 II | 딥러닝 시계열 · 잠재팩터 · Double ML — 복잡성을 기각하는 기준 | 13–15장 | 49 |
+| [W05](slides/W05_models_1.pdf) | 모델 개발 I | 정규화 선형 베이스라인 · GBM · 튜닝·해석·불확실성 | 11–12장 | 63 |
+| [W06](slides/W06_models_2.pdf) | 모델 개발 II | 딥러닝 시계열 · 잠재팩터 · Double ML — 복잡성을 기각하는 기준 | 13–15장 | 50 |
 
 ### Part III · 전략과 운영 (W7–W10)
 
 | | 주제 | 내용 | 원저 | 쪽 |
 |---|---|---|---|---|
-| [W07](slides/W07_strategy_1.pdf) | 전략 구현 I | 백테스트 프로토콜 · 포트폴리오 구성 · 거래비용 | 16–18장 | 19 |
-| [W08](slides/W08_strategy_2.pdf) | 전략 구현 II | 리스크 오버레이 · 킬 스위치 · 전략 종합 | 19–20장 | 18 |
-| [W09](slides/W09_advanced_ai.pdf) | 고급 AI | 강화학습 · RAG · 지식 그래프 · 에이전트 | 21–24장 | 48 |
-| [W10](slides/W10_production.pdf) | 프로덕션 | 백테스트-실거래 통합 · 드리프트 탐지 · 서킷 브레이커 | 25–26장 | 48 |
+| [W07](slides/W07_strategy_1.pdf) | 전략 구현 I | 백테스트 프로토콜 · 포트폴리오 구성 · 거래비용 | 16–18장 | 20 |
+| [W08](slides/W08_strategy_2.pdf) | 전략 구현 II | 리스크 오버레이 · 킬 스위치 · 전략 종합 | 19–20장 | 19 |
+| [W09](slides/W09_advanced_ai.pdf) | 고급 AI | 강화학습 · RAG · 지식 그래프 · 에이전트 | 21–24장 | 49 |
+| [W10](slides/W10_production.pdf) | 프로덕션 | 백테스트-실거래 통합 · 드리프트 탐지 · 서킷 브레이커 | 25–26장 | 50 |
 
 ### Part IV · 종합과 케이스 (W11–W15)
 
 | | 주제 | 내용 | 원저 | 쪽 |
 |---|---|---|---|---|
-| [W11](slides/W11_systematic_edge.pdf) | 시스템의 비교우위 | 10주치 증거 종합 · 퀀트 커리어 · 팀 프로젝트 킥오프 | 27장 | 28 |
-| [W12](slides/W12_case_studies_1.pdf) | 케이스 I — 크로스에셋과 고빈도 | ETF · 크립토 펀딩 · NASDAQ-100 미시구조 | 케이스 | 48 |
-| [W13](slides/W13_case_studies_2.pdf) | 케이스 II — 주식 횡단면과 통화 | 주식+옵션 · 기업 특성 · FX 페어 | 케이스 | 41 |
-| [W14](slides/W14_case_studies_3.pdf) | 케이스 III — 선물·옵션·광역 패널 | CME 선물 · S&P500 옵션 · 미국 주식 패널 | 케이스 | 57 |
-| [W15](slides/W15_synthesis.pdf) | 종합 — 프로세스가 곧 비교우위 | 아홉 실험의 교훈 · 조직 정착 · 팀 발표 | 종합 | 48 |
+| [W11](slides/W11_systematic_edge.pdf) | 시스템의 비교우위 | 10주치 증거 종합 · 퀀트 커리어 · 팀 프로젝트 킥오프 | 27장 | 29 |
+| [W12](slides/W12_case_studies_1.pdf) | 케이스 I — 크로스에셋과 고빈도 | ETF · 크립토 펀딩 · NASDAQ-100 미시구조 | 케이스 | 49 |
+| [W13](slides/W13_case_studies_2.pdf) | 케이스 II — 주식 횡단면과 통화 | 주식+옵션 · 기업 특성 · FX 페어 | 케이스 | 42 |
+| [W14](slides/W14_case_studies_3.pdf) | 케이스 III — 선물·옵션·광역 패널 | CME 선물 · S&P500 옵션 · 미국 주식 패널 | 케이스 | 58 |
+| [W15](slides/W15_synthesis.pdf) | 종합 — 프로세스가 곧 비교우위 | 아홉 실험의 교훈 · 조직 정착 · 팀 발표 | 종합 | 49 |
 
 ### 부록
 
 | | 주제 | 내용 | 쪽 |
 |---|---|---|---|
-| [A1](slides/appendix/DATA_catalog.pdf) | 실습 데이터셋 종합 | 31개 데이터셋 카탈로그 · 접근 등급 · 케이스 매핑 · 시점 정합 | 28 |
-| [A2](slides/appendix/TA_sessions.pdf) | 조교 세션 — 환경과 여섯 라이브러리 | TA0 환경 설정 + TA1–TA5 ml4t 라이브러리 실습 트랙 | 55 |
+| [A1](slides/appendix/DATA_catalog.pdf) | 실습 데이터셋 종합 | 31개 데이터셋 카탈로그 · 접근 등급 · 케이스 매핑 · 시점 정합 | 29 |
+| [A2](slides/appendix/TA_sessions.pdf) | 조교 세션 — 환경과 여섯 라이브러리 | TA0 환경 설정 + TA1–TA5 ml4t 라이브러리 실습 트랙 | 56 |
 
 ---
 
@@ -98,7 +98,7 @@
 | W12–W14 케이스 스터디 | 대응 주차 없음 — 대학원은 재현 프로젝트로 대체 |
 | W15 종합·팀 발표 | [W15–16](https://github.com/keerhee/ml4t-grad-lectures/blob/main/slides/W15_W16_Seminar_Operations.pdf) 재현 세미나 |
 
-두 과정은 용어를 공유합니다 — 미래정보 누출(look-ahead bias), 퍼징 CV, 수용규모(capacity), 근본법칙(IR ≈ IC·√BR) 등 같은 표기를 쓰므로 어느 쪽에서 읽기 시작해도 이어집니다.
+두 과정은 용어를 공유합니다 — 미래정보 누출(look-ahead bias), 퍼징 CV, 수용규모(capacity), 기본법칙(IR ≈ IC·√BR) 등 같은 표기를 쓰므로 어느 쪽에서 읽기 시작해도 이어집니다.
 
 ---
 
